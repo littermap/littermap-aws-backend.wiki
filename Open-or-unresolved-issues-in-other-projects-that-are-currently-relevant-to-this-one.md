@@ -40,6 +40,10 @@ The image scaling function is implemented in C++ and [uses](https://github.com/l
 
 The image scaling Lambda function is [implemented](https://github.com/littermap/littermap-aws-backend/blob/1b16f497497bf44da07823314ee00da6207942a6/functions/scale-image/src/main.cpp#L73) on top of this runtime.
 
+- [#124](https://github.com/awslabs/aws-lambda-cpp/issues/124#issuecomment-1371254135)
+
+  Moving the C++ Lambda build environment docker image from [Alpine 16.2](https://github.com/littermap/littermap-aws-backend/blob/b2c0fa311e983add3ba0c8bc49333950c7ff3e32/build-environments/cpp/Dockerfile#L7) to Alpine 17 will need to have this issue resolved in the [AWS C++ Lambda Runtime](https://github.com/littermap/littermap-aws-backend/blob/b2c0fa311e983add3ba0c8bc49333950c7ff3e32/build-environments/cpp/Dockerfile#L63)
+
 - [#170](https://github.com/awslabs/aws-lambda-cpp/issues/170)
 
   This will make it possible to choose whether building a C++ Lambda function produces a zip file or plain files
